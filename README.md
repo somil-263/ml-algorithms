@@ -49,35 +49,7 @@ Every model is derived from first principles, optimized using NumPy broadcasting
 
 ---
 
-## 📂 Suggested Repository Structure
 
-```text
-ml-algorithms-from-scratch/
-├── supervised_regression/
-│   ├── linear_polynomial_ridge.py
-│   ├── lasso_elasticnet.py
-│   ├── svr.py
-│   └── decision_tree_regressor.py
-├── supervised_classification/
-│   ├── logistic_regression.py
-│   ├── knn_classifier.py
-│   ├── gaussian_naive_bayes.py
-│   ├── linear_svm.py
-│   ├── decision_tree_classifier.py
-│   ├── random_forest.py
-│   └── gradient_boosting.py
-├── unsupervised/
-│   ├── kmeans.py
-│   └── pca.py
-├── metrics/
-│   └── evaluation_metrics.py
-├── notebooks/
-│   └── sklearn_verification_benchmarks.ipynb
-├── requirements.txt
-└── README.md
-```
-
----
 
 ## ⚡ Quickstart Example
 
